@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.dist/
+.build/
+.python-version
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Node/JS (future frontend)
+node_modules/
+dist/
+.next/
+.out/
+.turbo/
+
+# Logs
+*.log
+
+# Pytest
+.pytest_cache/
